@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+instance/
+.env
+.env.*
+
+# Flask-Migrate
+migrations/
+# Flask-Uploads
+uploads/
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# macOS
+.DS_Store
+# Node modules
+node_modules/
